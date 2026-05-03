@@ -1,0 +1,26 @@
+{
+  "name": "goit-advancedjs-hw-05",
+  "version": "1.0.0",
+  "description": "GoIT Advanced JavaScript Homework 05 - TypeScript setup",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "start": "web-dev-server --node-resolve --open --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Bedu1441/goit-advancedjs-hw-05.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Bedu1441/goit-advancedjs-hw-05/issues"
+  },
+  "homepage": "https://github.com/Bedu1441/goit-advancedjs-hw-05#readme",
+  "devDependencies": {
+    "@web/dev-server": "^0.4.6",
+    "typescript": "^5.0.0"
+  }
+}
